@@ -1,7 +1,7 @@
 ﻿{
-  "name": "Solara",
-  "short_name": "Solara",
-  "description": "Solara Web Music Player",
+  "name": "Ben's音乐小站",
+  "short_name": "Ben's音乐小站",
+  "description": "Ben's音乐小站 Web Music Player",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
